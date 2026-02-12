@@ -133,15 +133,15 @@ PROFILE = {
 EDUCATION = [
     {
         "degree": "Bachelor of Science in Information Technology",
-        "school": "University of the Philippines",
+        "school": "Cebu Institute of Technology – University (CIT-U)",
         "years": "2022 – 2026",
-        "details": "Major in Software Development. Active member of the IT Society.",
+        "details": "Currently pursuing a degree in IT.",
     },
     {
         "degree": "Senior High School — STEM Strand",
-        "school": "Philippine Science High School",
+        "school": "Cebu Institute of Technology – University (CIT-U)",
         "years": "2020 – 2022",
-        "details": "Graduated with honors. Led the robotics club.",
+        "details": "Completed during the COVID-19 pandemic.",
     },
 ]
 
@@ -369,6 +369,7 @@ elif page == "🎓 Education":
             - **Best Capstone Project** — IT Society, 2025
             """
         )
+        st.caption("⚠️ *Disclaimer: The certifications and awards listed above are sample/placeholder entries and are not real.*")
 
     # LaTeX showcase
     st.divider()
